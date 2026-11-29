@@ -1,0 +1,11 @@
+-----------------------------
+Name: ananth
+Tamil: 67
+English: 87
+Maths: 76
+Science: 56
+Social: 87
+Total: 373
+Average: 74.6
+Grade: C
+-----------------------------

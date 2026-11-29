@@ -1,0 +1,3 @@
+3924,ananth,bsc,460
+3928,ashwin,bsc,450
+3925,renith,bsc,400
